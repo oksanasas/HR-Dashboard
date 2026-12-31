@@ -6,6 +6,10 @@ HR analytics dashboard built on the classic MySQL **Employees** sample database,
 
 ![Overview page](images/overview.png)
 
+![Hiring page](images/hiring.png)
+
+![Compensation page](images/compensation.png)
+
 ---
 
 ## Brief
