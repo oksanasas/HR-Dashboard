@@ -1,4 +1,4 @@
--- employee data, as of 2022-12-31
+-- employee data as of 2022-12-31
 
 DECLARE as_of DATE DEFAULT DATE '2022-12-31';
 
