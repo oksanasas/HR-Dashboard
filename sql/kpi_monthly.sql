@@ -1,10 +1,12 @@
 CREATE OR REPLACE TABLE `gen-project-517316.employees.kpi_monthly` AS
 
+-- calendar
 WITH months AS (
   SELECT month_start, LAST_DAY(month_start, MONTH) AS month_end
   FROM UNNEST(GENERATE_DATE_ARRAY(DATE '2008-01-01', DATE '2022-12-01', INTERVAL 1 MONTH)) AS month_start
 ),
 
+-- list of active employees for each month
 active AS (
   SELECT DISTINCT m.month_start, m.month_end, de.emp_no
   FROM months m
@@ -13,12 +15,14 @@ active AS (
    AND de.to_date   >  m.month_end
 ),
 
+-- latest to_date is termination date, for employees who is still at the company it is 9999-01-01
 last_assignment AS (
   SELECT emp_no, MAX(to_date) AS end_date
   FROM `gen-project-517316.employees.dept_emp`
   GROUP BY emp_no
 ),
 
+-- number of terminated employees by the end of each month
 terminations AS (
   SELECT DATE_TRUNC(end_date, MONTH) AS month_start, COUNT(*) AS terminations
   FROM last_assignment
@@ -26,6 +30,7 @@ terminations AS (
   GROUP BY month_start
 ),
 
+-- tenure, gender distribution
 emp_monthly AS (
   SELECT
     a.month_start,
@@ -42,6 +47,7 @@ emp_monthly AS (
   GROUP BY a.month_start
 ),
 
+-- avg salary, payroll
 payroll AS (
   SELECT
     m.month_start,
@@ -53,6 +59,7 @@ payroll AS (
   GROUP BY m.month_start
 )
 
+-- all KPI
 SELECT 
   e.month_start,
   e.headcount_end,
