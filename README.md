@@ -4,11 +4,11 @@ HR analytics dashboard built on the classic MySQL **Employees** sample database,
 
 **[View the live dashboard](https://datastudio.google.com/reporting/acf04b83-4ccc-47e6-b17c-44c5cc8f3cd3?hl=en)**
 
-![Overview page](images/overview.png)
+![Overview page](img/overview.png)
 
-![Hiring page](images/hiring.png)
+![Hiring page](img/hiring.png)
 
-![Compensation page](images/compensation.png)
+![Compensation page](img/compensation.png)
 
 ---
 
