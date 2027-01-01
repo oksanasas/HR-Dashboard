@@ -2,7 +2,7 @@
 
 HR analytics dashboard built on the classic MySQL **Employees** sample database, modeled in **BigQuery** and visualized in **Looker Studio**.
 
-**[View the live dashboard](https://datastudio.google.com/reporting/acf04b83-4ccc-47e6-b17c-44c5cc8f3cd3)**
+**[View the live dashboard](https://datastudio.google.com/reporting/acf04b83-4ccc-47e6-b17c-44c5cc8f3cd3?hl=en)**
 
 ![Overview page](images/overview.png)
 
