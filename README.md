@@ -14,7 +14,7 @@ HR analytics dashboard built on the classic MySQL **Employees** sample database,
 
 ## Brief
 
-The (fictional) HR Director and CFO want to see every month what is happening with the company's people and payroll. The dashboard has to answer two groups of questions.
+The (fictional) HR Director and CFO want to see what is happening with the company's people and payroll. The dashboard has to answer two groups of questions.
 
 **Workforce size and dynamics**
 - How many people work here now, and how has headcount changed over time?
